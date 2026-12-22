@@ -1,0 +1,11 @@
+{
+  ".gitignore": "3c3c53618eda52af0b7262bd513502c1def7d1e964ce63f17e9bc8f6c87b3eaa",
+  "README.md": "519185dff1e0cdfe0ecbc7e179fcfd2137bc63513eed0ff98cf711f2ddfce551",
+  "analysis/reproduce.py": "50f86ab503ebb474d2ea09d9ac6904db75010123b8d4ba60978c501140dab877",
+  "data/README.md": "e4d9204048dbe42749d81c7642dccdfb4ea9216bace9678101fa1b3c67804724",
+  "requirements.txt": "06d28d69e958deafb09f0a44fcae9b548f15e4debc14ebc39aad5f0934856fbf",
+  "results/aggregate_summary.json": "2a3f34b260d378fef30a65fb4a5f5d6f3cbf9c1a9a68fd05452a1ac73d431882",
+  "results/indicators.csv": "96a1fd2f6176556751a352b2a6dde98081669360a87573b5dd307f25db5ad397",
+  "results/sector_summary.csv": "a4047e7b3be4f7688aef65126db2e96d336478a6d4a89defcfe81a4eb73fc5d9",
+  "tests/test_reproduce.py": "b79d762ed6736ada60133309e5fb9f8d9eddf2e71f9f98e7650bda440b9b456b"
+}
