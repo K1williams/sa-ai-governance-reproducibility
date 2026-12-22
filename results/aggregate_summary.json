@@ -1,0 +1,440 @@
+{
+  "source_filename": "Artificial Intelligence in the South African Financial Sector_Final.xlsx",
+  "source_sha256": "e337528755a5c47887a35005bb8f2e46ac541022aa53b58e0d9bc983bd8ef507",
+  "notes": [
+    "S1 and S2 are sensitivity scenarios, NOT established deduplication rules.",
+    "Governance responses are self-reported; they do not verify control effectiveness.",
+    "Published risk-management percentage remains unreconciled."
+  ],
+  "sector_info": {
+    "Banking": {
+      "rows": 11,
+      "columns": 277
+    },
+    "Insurance": {
+      "rows": 59,
+      "columns": 277
+    },
+    "Investments": {
+      "rows": 120,
+      "columns": 278
+    },
+    "Lending": {
+      "rows": 8,
+      "columns": 277
+    },
+    "Payments": {
+      "rows": 27,
+      "columns": 277
+    },
+    "Pensions": {
+      "rows": 3,
+      "columns": 261
+    }
+  },
+  "scenarios": {
+    "S0_original": {
+      "n": 228,
+      "match_count": 6,
+      "risk_category_union_count": 148,
+      "indicators": [
+        {
+          "indicator": "Risk management",
+          "published_pct": 68,
+          "count": 112,
+          "n": 228,
+          "pct": 49.123,
+          "rounded_pct": 49,
+          "matches_published": false
+        },
+        {
+          "indicator": "Data governance",
+          "published_pct": 55,
+          "count": 126,
+          "n": 228,
+          "pct": 55.263,
+          "rounded_pct": 55,
+          "matches_published": true
+        },
+        {
+          "indicator": "Accountable person or persons with responsibility for AI/ML framework",
+          "published_pct": 50,
+          "count": 111,
+          "n": 228,
+          "pct": 48.684,
+          "rounded_pct": 49,
+          "matches_published": false
+        },
+        {
+          "indicator": "Ethical guidelines and/or principles",
+          "published_pct": 49,
+          "count": 110,
+          "n": 228,
+          "pct": 48.246,
+          "rounded_pct": 48,
+          "matches_published": false
+        },
+        {
+          "indicator": "AI/ML framework, principles, guidelines, or best practice",
+          "published_pct": 45,
+          "count": 103,
+          "n": 228,
+          "pct": 45.175,
+          "rounded_pct": 45,
+          "matches_published": true
+        },
+        {
+          "indicator": "Operational risk management",
+          "published_pct": 45,
+          "count": 99,
+          "n": 228,
+          "pct": 43.421,
+          "rounded_pct": 43,
+          "matches_published": false
+        },
+        {
+          "indicator": "Board oversight of AI/ML framework",
+          "published_pct": 30,
+          "count": 68,
+          "n": 228,
+          "pct": 29.825,
+          "rounded_pct": 30,
+          "matches_published": true
+        },
+        {
+          "indicator": "Model development, validation and ongoing monitoring",
+          "published_pct": 28,
+          "count": 63,
+          "n": 228,
+          "pct": 27.632,
+          "rounded_pct": 28,
+          "matches_published": true
+        },
+        {
+          "indicator": "Outsourcing and third party risk management",
+          "published_pct": 28,
+          "count": 64,
+          "n": 228,
+          "pct": 28.07,
+          "rounded_pct": 28,
+          "matches_published": true
+        },
+        {
+          "indicator": "Model risk management (Inc. ML model identification and classification)",
+          "published_pct": 24,
+          "count": 56,
+          "n": 228,
+          "pct": 24.561,
+          "rounded_pct": 25,
+          "matches_published": false
+        },
+        {
+          "indicator": "Explainability and/or interpretability requirements",
+          "published_pct": 23,
+          "count": 51,
+          "n": 228,
+          "pct": 22.368,
+          "rounded_pct": 22,
+          "matches_published": false
+        },
+        {
+          "indicator": "Delegated to a third party (e.g. outsourced or third party risk management)",
+          "published_pct": 20,
+          "count": 47,
+          "n": 228,
+          "pct": 20.614,
+          "rounded_pct": 21,
+          "matches_published": false
+        },
+        {
+          "indicator": "ML auditing (including through third parties)",
+          "published_pct": 19,
+          "count": 41,
+          "n": 228,
+          "pct": 17.982,
+          "rounded_pct": 18,
+          "matches_published": false
+        },
+        {
+          "indicator": "Implementation of international guidance or requirements (e.g. EU AI Act)",
+          "published_pct": 18,
+          "count": 40,
+          "n": 228,
+          "pct": 17.544,
+          "rounded_pct": 18,
+          "matches_published": true
+        }
+      ]
+    },
+    "S1_full_match_sensitivity": {
+      "n": 220,
+      "match_count": 12,
+      "risk_category_union_count": 143,
+      "indicators": [
+        {
+          "indicator": "Risk management",
+          "published_pct": 68,
+          "count": 109,
+          "n": 220,
+          "pct": 49.545,
+          "rounded_pct": 50,
+          "matches_published": false
+        },
+        {
+          "indicator": "Data governance",
+          "published_pct": 55,
+          "count": 121,
+          "n": 220,
+          "pct": 55.0,
+          "rounded_pct": 55,
+          "matches_published": true
+        },
+        {
+          "indicator": "Accountable person or persons with responsibility for AI/ML framework",
+          "published_pct": 50,
+          "count": 109,
+          "n": 220,
+          "pct": 49.545,
+          "rounded_pct": 50,
+          "matches_published": true
+        },
+        {
+          "indicator": "Ethical guidelines and/or principles",
+          "published_pct": 49,
+          "count": 108,
+          "n": 220,
+          "pct": 49.091,
+          "rounded_pct": 49,
+          "matches_published": true
+        },
+        {
+          "indicator": "AI/ML framework, principles, guidelines, or best practice",
+          "published_pct": 45,
+          "count": 100,
+          "n": 220,
+          "pct": 45.455,
+          "rounded_pct": 45,
+          "matches_published": true
+        },
+        {
+          "indicator": "Operational risk management",
+          "published_pct": 45,
+          "count": 98,
+          "n": 220,
+          "pct": 44.545,
+          "rounded_pct": 45,
+          "matches_published": true
+        },
+        {
+          "indicator": "Board oversight of AI/ML framework",
+          "published_pct": 30,
+          "count": 66,
+          "n": 220,
+          "pct": 30.0,
+          "rounded_pct": 30,
+          "matches_published": true
+        },
+        {
+          "indicator": "Model development, validation and ongoing monitoring",
+          "published_pct": 28,
+          "count": 62,
+          "n": 220,
+          "pct": 28.182,
+          "rounded_pct": 28,
+          "matches_published": true
+        },
+        {
+          "indicator": "Outsourcing and third party risk management",
+          "published_pct": 28,
+          "count": 61,
+          "n": 220,
+          "pct": 27.727,
+          "rounded_pct": 28,
+          "matches_published": true
+        },
+        {
+          "indicator": "Model risk management (Inc. ML model identification and classification)",
+          "published_pct": 24,
+          "count": 54,
+          "n": 220,
+          "pct": 24.545,
+          "rounded_pct": 25,
+          "matches_published": false
+        },
+        {
+          "indicator": "Explainability and/or interpretability requirements",
+          "published_pct": 23,
+          "count": 50,
+          "n": 220,
+          "pct": 22.727,
+          "rounded_pct": 23,
+          "matches_published": true
+        },
+        {
+          "indicator": "Delegated to a third party (e.g. outsourced or third party risk management)",
+          "published_pct": 20,
+          "count": 44,
+          "n": 220,
+          "pct": 20.0,
+          "rounded_pct": 20,
+          "matches_published": true
+        },
+        {
+          "indicator": "ML auditing (including through third parties)",
+          "published_pct": 19,
+          "count": 41,
+          "n": 220,
+          "pct": 18.636,
+          "rounded_pct": 19,
+          "matches_published": true
+        },
+        {
+          "indicator": "Implementation of international guidance or requirements (e.g. EU AI Act)",
+          "published_pct": 18,
+          "count": 40,
+          "n": 220,
+          "pct": 18.182,
+          "rounded_pct": 18,
+          "matches_published": true
+        }
+      ]
+    },
+    "S2_215_field_sensitivity": {
+      "n": 218,
+      "match_count": 11,
+      "risk_category_union_count": 142,
+      "indicators": [
+        {
+          "indicator": "Risk management",
+          "published_pct": 68,
+          "count": 108,
+          "n": 218,
+          "pct": 49.541,
+          "rounded_pct": 50,
+          "matches_published": false
+        },
+        {
+          "indicator": "Data governance",
+          "published_pct": 55,
+          "count": 121,
+          "n": 218,
+          "pct": 55.505,
+          "rounded_pct": 56,
+          "matches_published": false
+        },
+        {
+          "indicator": "Accountable person or persons with responsibility for AI/ML framework",
+          "published_pct": 50,
+          "count": 108,
+          "n": 218,
+          "pct": 49.541,
+          "rounded_pct": 50,
+          "matches_published": true
+        },
+        {
+          "indicator": "Ethical guidelines and/or principles",
+          "published_pct": 49,
+          "count": 106,
+          "n": 218,
+          "pct": 48.624,
+          "rounded_pct": 49,
+          "matches_published": true
+        },
+        {
+          "indicator": "AI/ML framework, principles, guidelines, or best practice",
+          "published_pct": 45,
+          "count": 98,
+          "n": 218,
+          "pct": 44.954,
+          "rounded_pct": 45,
+          "matches_published": true
+        },
+        {
+          "indicator": "Operational risk management",
+          "published_pct": 45,
+          "count": 97,
+          "n": 218,
+          "pct": 44.495,
+          "rounded_pct": 44,
+          "matches_published": false
+        },
+        {
+          "indicator": "Board oversight of AI/ML framework",
+          "published_pct": 30,
+          "count": 66,
+          "n": 218,
+          "pct": 30.275,
+          "rounded_pct": 30,
+          "matches_published": true
+        },
+        {
+          "indicator": "Model development, validation and ongoing monitoring",
+          "published_pct": 28,
+          "count": 62,
+          "n": 218,
+          "pct": 28.44,
+          "rounded_pct": 28,
+          "matches_published": true
+        },
+        {
+          "indicator": "Outsourcing and third party risk management",
+          "published_pct": 28,
+          "count": 60,
+          "n": 218,
+          "pct": 27.523,
+          "rounded_pct": 28,
+          "matches_published": true
+        },
+        {
+          "indicator": "Model risk management (Inc. ML model identification and classification)",
+          "published_pct": 24,
+          "count": 53,
+          "n": 218,
+          "pct": 24.312,
+          "rounded_pct": 24,
+          "matches_published": true
+        },
+        {
+          "indicator": "Explainability and/or interpretability requirements",
+          "published_pct": 23,
+          "count": 50,
+          "n": 218,
+          "pct": 22.936,
+          "rounded_pct": 23,
+          "matches_published": true
+        },
+        {
+          "indicator": "Delegated to a third party (e.g. outsourced or third party risk management)",
+          "published_pct": 20,
+          "count": 44,
+          "n": 218,
+          "pct": 20.183,
+          "rounded_pct": 20,
+          "matches_published": true
+        },
+        {
+          "indicator": "ML auditing (including through third parties)",
+          "published_pct": 19,
+          "count": 41,
+          "n": 218,
+          "pct": 18.807,
+          "rounded_pct": 19,
+          "matches_published": true
+        },
+        {
+          "indicator": "Implementation of international guidance or requirements (e.g. EU AI Act)",
+          "published_pct": 18,
+          "count": 39,
+          "n": 218,
+          "pct": 17.89,
+          "rounded_pct": 18,
+          "matches_published": true
+        }
+      ]
+    }
+  },
+  "matching_counts": {
+    "full": 8,
+    "first_215_columns": 10
+  }
+}
