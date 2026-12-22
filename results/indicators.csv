@@ -1,0 +1,43 @@
+scenario,indicator,published_pct,count,n,pct,rounded_pct,matches_published
+S0_original,Risk management,68,112,228,49.123,49,False
+S0_original,Data governance,55,126,228,55.263,55,True
+S0_original,Accountable person or persons with responsibility for AI/ML framework,50,111,228,48.684,49,False
+S0_original,Ethical guidelines and/or principles,49,110,228,48.246,48,False
+S0_original,"AI/ML framework, principles, guidelines, or best practice",45,103,228,45.175,45,True
+S0_original,Operational risk management,45,99,228,43.421,43,False
+S0_original,Board oversight of AI/ML framework,30,68,228,29.825,30,True
+S0_original,"Model development, validation and ongoing monitoring",28,63,228,27.632,28,True
+S0_original,Outsourcing and third party risk management,28,64,228,28.07,28,True
+S0_original,Model risk management (Inc. ML model identification and classification),24,56,228,24.561,25,False
+S0_original,Explainability and/or interpretability requirements,23,51,228,22.368,22,False
+S0_original,Delegated to a third party (e.g. outsourced or third party risk management),20,47,228,20.614,21,False
+S0_original,ML auditing (including through third parties),19,41,228,17.982,18,False
+S0_original,Implementation of international guidance or requirements (e.g. EU AI Act),18,40,228,17.544,18,True
+S1_full_match_sensitivity,Risk management,68,109,220,49.545,50,False
+S1_full_match_sensitivity,Data governance,55,121,220,55.0,55,True
+S1_full_match_sensitivity,Accountable person or persons with responsibility for AI/ML framework,50,109,220,49.545,50,True
+S1_full_match_sensitivity,Ethical guidelines and/or principles,49,108,220,49.091,49,True
+S1_full_match_sensitivity,"AI/ML framework, principles, guidelines, or best practice",45,100,220,45.455,45,True
+S1_full_match_sensitivity,Operational risk management,45,98,220,44.545,45,True
+S1_full_match_sensitivity,Board oversight of AI/ML framework,30,66,220,30.0,30,True
+S1_full_match_sensitivity,"Model development, validation and ongoing monitoring",28,62,220,28.182,28,True
+S1_full_match_sensitivity,Outsourcing and third party risk management,28,61,220,27.727,28,True
+S1_full_match_sensitivity,Model risk management (Inc. ML model identification and classification),24,54,220,24.545,25,False
+S1_full_match_sensitivity,Explainability and/or interpretability requirements,23,50,220,22.727,23,True
+S1_full_match_sensitivity,Delegated to a third party (e.g. outsourced or third party risk management),20,44,220,20.0,20,True
+S1_full_match_sensitivity,ML auditing (including through third parties),19,41,220,18.636,19,True
+S1_full_match_sensitivity,Implementation of international guidance or requirements (e.g. EU AI Act),18,40,220,18.182,18,True
+S2_215_field_sensitivity,Risk management,68,108,218,49.541,50,False
+S2_215_field_sensitivity,Data governance,55,121,218,55.505,56,False
+S2_215_field_sensitivity,Accountable person or persons with responsibility for AI/ML framework,50,108,218,49.541,50,True
+S2_215_field_sensitivity,Ethical guidelines and/or principles,49,106,218,48.624,49,True
+S2_215_field_sensitivity,"AI/ML framework, principles, guidelines, or best practice",45,98,218,44.954,45,True
+S2_215_field_sensitivity,Operational risk management,45,97,218,44.495,44,False
+S2_215_field_sensitivity,Board oversight of AI/ML framework,30,66,218,30.275,30,True
+S2_215_field_sensitivity,"Model development, validation and ongoing monitoring",28,62,218,28.44,28,True
+S2_215_field_sensitivity,Outsourcing and third party risk management,28,60,218,27.523,28,True
+S2_215_field_sensitivity,Model risk management (Inc. ML model identification and classification),24,53,218,24.312,24,True
+S2_215_field_sensitivity,Explainability and/or interpretability requirements,23,50,218,22.936,23,True
+S2_215_field_sensitivity,Delegated to a third party (e.g. outsourced or third party risk management),20,44,218,20.183,20,True
+S2_215_field_sensitivity,ML auditing (including through third parties),19,41,218,18.807,19,True
+S2_215_field_sensitivity,Implementation of international guidance or requirements (e.g. EU AI Act),18,39,218,17.89,18,True
