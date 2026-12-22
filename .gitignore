@@ -1,0 +1,8 @@
+data/*
+!data/README.md
+local_results/
+results/matching_rows.csv
+results/summary.json
+__pycache__/
+*.pyc
+.venv/
